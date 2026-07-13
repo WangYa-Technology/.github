@@ -46,6 +46,12 @@
 <tr>
 <td width="50%" valign="top">
 
+<p>
+  <a href="https://ai.hctopup.com/">
+    <img src="assets/hcai-logo.png" alt="HCAI" width="48" height="48" />
+  </a>
+</p>
+
 ### [HCAI](https://ai.hctopup.com/)
 **AI API Gateway · 智能中转站**
 
@@ -60,6 +66,12 @@
 
 </td>
 <td width="50%" valign="top">
+
+<p>
+  <a href="https://router.hctopup.com/">
+    <img src="assets/hcai-logo.png" alt="HCAI Router" width="48" height="48" />
+  </a>
+</p>
 
 ### [HCAI Router](https://router.hctopup.com/)
 **Unified AI Gateway · 统一路由网关**
@@ -243,6 +255,12 @@ We provide highly available, scalable AI access infrastructure for enterprises a
 <tr>
 <td width="50%" valign="top">
 
+<p>
+  <a href="https://ai.hctopup.com/">
+    <img src="assets/hcai-logo.png" alt="HCAI" width="48" height="48" />
+  </a>
+</p>
+
 ### [HCAI](https://ai.hctopup.com/)
 **AI API Gateway**
 
@@ -257,6 +275,12 @@ A one-stop AI API relay service for individuals and teams.
 
 </td>
 <td width="50%" valign="top">
+
+<p>
+  <a href="https://router.hctopup.com/">
+    <img src="assets/hcai-logo.png" alt="HCAI Router" width="48" height="48" />
+  </a>
+</p>
 
 ### [HCAI Router](https://router.hctopup.com/)
 **Unified AI Gateway**
